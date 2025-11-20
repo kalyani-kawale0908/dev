@@ -1,0 +1,79 @@
+GitHub 
+
+>>>git clone"code link"
+github -> settings->developer setting -> ->personal access tokens ->token classic -> generate new -> generate new classic ->
+->tick all -> generate token ->copy token ->
+>>> touch file.html-> git init -> status -> add->commit -> status ->git branch demo3 -> git checkout demo3 -> touch styles -> commit -> 
+=================
+
+gitLab
++ -> create blank project -> create ->profile -> edit -> personal access toke -> add new token -> tick all -> create ->copy
+>>> git clone" link" -> code http
+>>touch c1.html
+>>init > status -> add c1.html-> status -> commit -> status ->
+>> git branch d -> checkout -> touch -> add -> status-> commit -> 
+>>git push origin d -> token password
+GitHub merge
+>>git checkout main
+>>git pull main
+ 
+===================================
+
+bitbucket
+create -> repo -> public ->redme ->yes ->
+clone -> copy ->
+>>> git clone ""
+setting -> app pass->goto api tokens ->create api token with scope -> name -> ->next -> bitbucket -> action ->d,w,r ->click all scope type ->create -> pass1 -> 
+
+>>>git touch a.html -> git init -> status->add->status->commit->git branch s1 ->
+checkout -> touch b.css -> status -> add->status->commit ->git push origin s1 -> checkout main->git pull origin main
+
+==========
+
+Jenkins 
+user 
+password
+
+ngrok http 8080 ->visit site ->jenkins->new item->name->freestyle ->ok->general -> git ->GitHub repolink ->main >GitHub hook trigger scam pooling ->bult->execute sell
+>>>sudo nautilus -> pass ->
+other locations ->ubuntu->var->www->html->folder ->[permissions] sudo chown -R Jenkins:jenkins var/www/html/MyApp
+ folder_path
+
+ -> cp -r * /var/www/html/MyApp-> save->
+
+build now -> green tick
+
+GitHub = settings -> webhooks ->add webhook -> payload url (ngrok app)->content type =application/json ->send me everything ->add webhook -> refresh
+chrome = 0.0.0.0/MyApp/file
+
+GitHub la jaun file change
+Jenkins = build now -> refresh 
+
+
+======
+maven 
+
+mvn archetype:generate DgroupId=com.example -DartifactId=MyApp -DinteractiveMode=false 
+cd MyApp
+>>>tree 
+mvn compile ->(error) 
+open pom.xml - > 
+<properties>
+<gaol>
+mvn exec:java
+mvn package
+===
+
+maven :- github.com/Rutz09/mvn
+docker :- github.com/Rutz09/doc
+ ========= 
+docker 
+
+folder -> Kalyani ->2 files = index.html and Dockerfile
+enter ------
+
+sudo docker build -t project 
+sudo docker run -p 8092:80 -d project
+
+localhost:8092
+
